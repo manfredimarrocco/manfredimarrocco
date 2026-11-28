@@ -39,7 +39,7 @@ Consulente in **IT Governance, GRC (Governance, Risk & Compliance) e Cybersecuri
 | Auditor/Lead Auditor ISO/IEC 27001:2022 | 16 luglio 2026 | Non indicata | Attestato n. 1231/2026 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf) |
 | Auditor/Lead Auditor ISO 9001:2015 | 16 luglio 2026 | Non indicata | Attestato n. 2299/2026 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%209001.pdf) |
 
-Attestati di formazione rilasciati da **We Learn S.r.l.**, con superamento dell’esame. Le icone collegano alle copie pubbliche con il codice fiscale oscurato; gli originali sono conservati privatamente.
+Attestati di formazione rilasciati da **We Learn S.r.l.**, con superamento dell’esame
 
 ## Lead Auditor ISO/IEC 42001:2023
 
@@ -56,8 +56,6 @@ Attestati di formazione rilasciati da **We Learn S.r.l.**, con superamento dell�
 | Auditor/Lead Auditor ISO 37001:2025 | 4 novembre 2026 | Non indicata | A37001.26-11.04.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_37001_2025_Auditor_Lead_Auditor_Attestato.pdf) |
 
 Attestato di idoneità rilasciato da **ACM CERT S.r.l.**, con superamento dell’esame. L’icona collega al documento pubblico nel repository.
-
-ISO 37001:2025 — Auditor/Lead Auditor course completion and examination (ACM CERT). Attestato di idoneità, corso con esame di 16 ore sulla prevenzione della corruzione; corso concluso il 2 novembre 2026, iscritto al n. 363 del Registro Corsi Riconosciuti AICQ SICEV. Non costituisce certificazione personale accreditata.
 
 ## Qualifiche Mastermind Assurance
 
