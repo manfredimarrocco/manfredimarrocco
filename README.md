@@ -41,10 +41,6 @@ Consulente in **IT Governance, GRC (Governance, Risk & Compliance) e Cybersecuri
 
 Attestati di formazione rilasciati da **We Learn S.r.l.**, con superamento dell’esame
 
-## Lead Auditor ISO/IEC 42001:2023
-
-**ACM CERT · Mastermind Assurance** — [Consulta entrambi gli attestati](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20Auditor%20ISO%20IEC%2042001%202023%20-%20ACM%20CERT%20e%20Mastermind.pdf) (PDF unico: ACM CERT, poi Mastermind Assurance).
-
 ## Qualifiche ACM CERT
 
 <a href="https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2022301.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.acmcert.net/wp-content/uploads/2024/08/LOGO-ACM-WHITE-351.fw_.png"><img src="https://www.acmcert.net/wp-content/uploads/2021/03/cropped-logo-quadrato-512.fw_-1-180x180.png" alt="Lead Auditor ISO 22301:2019 — ACM CERT: apri attestato" width="180"></picture></a>
