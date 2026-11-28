@@ -36,6 +36,7 @@ Attestati di formazione rilasciati da **We Learn S.r.l.**, con superamento dell�
 | --- | --- | --- | --- | --- |
 | Lead Auditor ISO/IEC 42001:2023 | 16 ottobre 2026 | Non indicata | A42001.26-10.16.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20Auditor%20ISO%20IEC%2042001%202023%20-%20ACM%20CERT%20-%20pubblico.pdf) |
 | Lead Auditor ISO 22301:2019 | 6 ottobre 2026 | Non indicata | A22301. 26-10.06.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2022301.pdf) |
+| Attestato di idoneità — ISO 19011:2026 | 13 ottobre 2026 | Non indicata | A19011.26-10.13.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Attestato%20ISO%2019011%202026.pdf) |
 | Auditor/Lead Auditor ISO 37001:2025 | 4 novembre 2026 | Non indicata | A37001.26-11.04.1 | [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/ISO_37001_2025_Auditor_Lead_Auditor_Attestato.pdf) |
 
 Attestati di idoneità rilasciati da **ACM CERT S.r.l.**, con superamento dell’esame.
@@ -54,6 +55,7 @@ Attestati di competenza rilasciati da **Mastermind Assurance**, con superamento 
 
 ## Approfondimenti e documenti
 
+- Tecniche di audit UNI EN ISO 19011:2018 e UNI CEI EN ISO/IEC 17021-1:2015 — [Apri PDF](https://github.com/manfredimarrocco/Certificazioni/blob/main/Tecniche%20di%20Audit%20UNI%20EN%20ISO%20190112018%20e%20UNI%20CEI%20EN%20ISO%20IEC%2017021-12015.pdf)
 - [Profilo professionale e aree di competenza](https://manfredimarrocco.blog/)
 - [Certificazioni e attestati pubblici](https://github.com/manfredimarrocco/Certificazioni)
 
