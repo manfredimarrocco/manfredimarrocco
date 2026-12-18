@@ -19,7 +19,6 @@ Le demo di Titanium e Odisseo sono open source, disponibili in versione stabile 
 ## Qualifiche We Learn
 
 <a href="https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%2027001.pdf"><img src="https://www.we-learn.it/wp-content/uploads/2024/01/cropped-logo-we-social-180x180.png" alt="Auditor/Lead Auditor ISO/IEC 27001:2022 — We Learn: apri attestato" width="130"></a>
-<a href="https://github.com/manfredimarrocco/Certificazioni/blob/main/Lead%20auditor%209001.pdf"><img src="https://www.we-learn.it/wp-content/uploads/2024/01/cropped-logo-we-social-180x180.png" alt="Auditor/Lead Auditor ISO 9001:2015 — We Learn: apri attestato" width="130"></a>
 
 | Qualifica | Rilascio | Scadenza | Credenziale | Attestato |
 | --- | --- | --- | --- | --- |
